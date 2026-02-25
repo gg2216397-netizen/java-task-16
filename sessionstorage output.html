@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- saved from url=(0069)file:///C:/Users/Gowtham/Desktop/java%20task%2016/sessionstorage.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Session Storage Example</h2>
+
+<input type="text" id="email" placeholder="Enter your email">
+<button onclick="saveSession()">Save</button>
+<button onclick="getSession()">Get</button>
+
+<p id="result"></p>
+
+<script>
+  function saveSession() {
+    var email = document.getElementById("email").value;
+    sessionStorage.setItem("useremail", email);
+    alert("Data Saved in Session Storage");
+  }
+
+  function getSession() {
+    var storedEmail = sessionStorage.getItem("useremail");
+    document.getElementById("result").innerHTML = storedEmail;
+  }
+</script>
+
+</body></html>

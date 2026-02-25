@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!-- saved from url=(0067)file:///C:/Users/Gowtham/Desktop/java%20task%2016/localstorage.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Local Storage Example</h2>
+
+<input type="text" id="name" placeholder="Enter your name">
+<button onclick="saveData()">Save</button>
+<button onclick="getData()">Get</button>
+
+<p id="output"></p>
+
+<script>
+  function saveData() {
+    var name = document.getElementById("name").value;
+    localStorage.setItem("username", name);
+    alert("Data Saved in Local Storage");
+  }
+
+  function getData() {
+    var storedName = localStorage.getItem("username");
+    document.getElementById("output").innerHTML = storedName;
+  }
+</script>
+
+</body></html>
